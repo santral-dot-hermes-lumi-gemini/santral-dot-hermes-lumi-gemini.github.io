@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>Derin Pano</title>
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#0a0d14;cursor:none}
+#st{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#0a0d14;-webkit-transform-origin:0 0;transform-origin:0 0}
+.pg{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;opacity:0;-webkit-transition:opacity .618s ease-out;transition:opacity .618s ease-out}
+.pg img{position:absolute;display:block;border:0;margin:0;padding:0;max-width:none;-webkit-user-select:none;user-select:none}
+.cl{position:absolute;overflow:hidden}
+#uy{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#000;display:none}
+#izin{position:absolute;left:0;top:0;width:100%;height:100%;background:rgba(5,8,14,.86);z-index:500;display:none;text-align:center;font-family:Arial,Helvetica,sans-serif;cursor:pointer;outline:none}
+#izin .orta{display:table;width:100%;height:100%}
+#izin .hucre{display:table-cell;vertical-align:middle;text-align:center}
+#izin .ic{display:inline-block;text-align:center;padding:26px 38px;border-radius:14px;background:#16233a;border:3px solid #2f7fd6;max-width:76%}
+#izin b{display:block;font-size:30px;color:#fff;line-height:1.3}
+#izin small{display:block;font-size:17px;color:#a9b5c8;margin-top:12px;line-height:1.5}
+</style></head>
+<body><div id="st"><div id="uy"></div></div>
+<div id="izin" tabindex="0"><div class="orta"><div class="hucre"><div class="ic">
+<b>KALICI TAM EKRAN — KUMANDAYLA OK TUSUNA BAS</b>
+<small>Tarayici izin sorarsa Evet / Izin ver sec.
+    Tam ekran acikken bu yazi kaybolur ve bir daha cikmaz.<br/>
+    TV'yi kapatip actiginda sadece bir kez yine gorunur.</small>
+</div></div></div></div>
+<script>
+/* Derin Pano TV: PC sayfasinin birebir goruntuleri (otomatik uretilir, elle duzenlemeyin). */
+var D={"v":"beee6412e4b5","n":18,"slot":60000,"step":1,"tick":45,"bekle":2500,"k":1.40625,"ub":1080,"ue":540,"bgc":"#0a0d14","p":[{"name":"VEFA(Major certificates)","bg":"p00-bg.png","bgB":24952,"a":{"f":"p00-alt.png","B":265969,"pw":1806,"ph":2565,"bx":58,"by":344,"bw":1805,"bh":700,"tx":0,"ty":11,"tur":0,"mx":1326}},{"name":"VEFA(Radio & Safety Certificates)","bg":"p01-bg.png","bgB":25183,"u":{"f":"p01-ust.png","B":6865,"pw":1806,"ph":209,"bx":58,"by":321,"bw":1805,"bh":209,"tx":0,"ty":0,"tur":149,"mx":0},"a":{"f":"p01-alt.png","B":320841,"pw":1806,"ph":3364,"bx":58,"by":553,"bw":1805,"bh":491,"tx":0,"ty":11,"tur":0,"mx":2043}},{"name":"VEFA(Crew certificates)","bg":"p02-bg.png","bgB":43973,"u":{"f":"p02-ust.png","B":18617,"pw":1806,"ph":239,"bx":58,"by":321,"bw":1805,"bh":239,"tx":0,"ty":0,"tur":170,"mx":0},"a":{"f":"p02-alt.png","B":151899,"pw":1806,"ph":1086,"bx":58,"by":861,"bw":1805,"bh":183,"tx":0,"ty":11,"tur":0,"mx":641}},{"name":"FIYEZ(Major certificates)","bg":"p03-bg.png","bgB":25001,"u":{"f":"p03-ust.png","B":338463,"pw":1806,"ph":3774,"bx":58,"by":321,"bw":1805,"bh":464,"tx":0,"ty":0,"tur":1342,"mx":2354},"a":{"f":"p03-alt.png","B":136564,"pw":1806,"ph":1086,"bx":58,"by":808,"bw":1805,"bh":236,"tx":0,"ty":11,"tur":0,"mx":604}},{"name":"FIYEZ(Radio & Safety Certificates)","bg":"p04-bg.png","bgB":25719,"a":{"f":"p04-alt.png","B":278458,"pw":1806,"ph":2401,"bx":58,"by":344,"bw":1805,"bh":700,"tx":0,"ty":11,"tur":0,"mx":1209}},{"name":"FIYEZ(Crew certificates)","bg":"p05-bg.png","bgB":44399,"a":{"f":"p05-alt.png","B":91536,"pw":1806,"ph":544,"bx":58,"by":622,"bw":1805,"bh":422,"tx":0,"ty":11,"tur":0,"mx":87}},{"name":"SEFA(Major certificates)","bg":"p06-bg.png","bgB":25281,"u":{"f":"p06-ust.png","B":88631,"pw":1806,"ph":1048,"bx":58,"by":321,"bw":1805,"bh":464,"tx":0,"ty":0,"tur":372,"mx":415},"a":{"f":"p06-alt.png","B":189966,"pw":1806,"ph":1668,"bx":58,"by":808,"bw":1805,"bh":236,"tx":0,"ty":11,"tur":0,"mx":1018}},{"name":"SEFA(Radio & Safety Certificates)","bg":"p07-bg.png","bgB":25936,"a":{"f":"p07-alt.png","B":275550,"pw":1806,"ph":2213,"bx":58,"by":344,"bw":1805,"bh":700,"tx":0,"ty":11,"tur":0,"mx":1076}},{"name":"SEFA(Crew certificates)","bg":"p08-bg.png","bgB":44756,"a":{"f":"p08-alt.png","B":88476,"pw":1806,"ph":544,"bx":58,"by":622,"bw":1805,"bh":422,"tx":0,"ty":11,"tur":0,"mx":87}},{"name":"SEBA(Major certificates)","bg":"p09-bg.png","bgB":25605,"u":{"f":"p09-ust.png","B":329640,"pw":1806,"ph":5023,"bx":58,"by":321,"bw":1805,"bh":464,"tx":0,"ty":0,"tur":1786,"mx":3242},"a":{"f":"p09-alt.png","B":127961,"pw":1806,"ph":1024,"bx":58,"by":808,"bw":1805,"bh":236,"tx":0,"ty":11,"tur":0,"mx":560}},{"name":"SEBA(Radio & Safety Certificates)","bg":"p10-bg.png","bgB":26332,"a":{"f":"p10-alt.png","B":224644,"pw":1806,"ph":2004,"bx":58,"by":344,"bw":1805,"bh":700,"tx":0,"ty":11,"tur":0,"mx":927}},{"name":"SEBA(Crew certificates)","bg":"p11-bg.png","bgB":45254,"a":{"f":"p11-alt.png","B":53237,"pw":1806,"ph":391,"bx":58,"by":622,"bw":1805,"bh":422,"tx":0,"ty":11,"tur":0,"mx":0}},{"name":"SEA EAGLE(Major certificates)","bg":"p12-bg.png","bgB":27167,"a":{"f":"p12-alt.png","B":250574,"pw":1806,"ph":2014,"bx":58,"by":344,"bw":1805,"bh":700,"tx":0,"ty":11,"tur":0,"mx":935}},{"name":"SEA EAGLE(Radio & Safety Certificates)","bg":"p13-bg.png","bgB":27584,"u":{"f":"p13-ust.png","B":9183,"pw":1806,"ph":157,"bx":58,"by":321,"bw":1805,"bh":157,"tx":0,"ty":0,"tur":112,"mx":0},"a":{"f":"p13-alt.png","B":329107,"pw":1806,"ph":2796,"bx":58,"by":501,"bw":1805,"bh":543,"tx":0,"ty":11,"tur":0,"mx":1602}},{"name":"SEA EAGLE(Crew certificates)","bg":"p14-bg.png","bgB":46962,"u":{"f":"p14-ust.png","B":5948,"pw":1806,"ph":119,"bx":58,"by":321,"bw":1805,"bh":119,"tx":0,"ty":0,"tur":85,"mx":0},"a":{"f":"p14-alt.png","B":89397,"pw":1806,"ph":613,"bx":58,"by":741,"bw":1805,"bh":303,"tx":0,"ty":12,"tur":0,"mx":221}},{"name":"ZAGOR(Major certificates)","bg":"p15-bg.png","bgB":26774,"a":{"f":"p15-alt.png","B":218249,"pw":1806,"ph":1752,"bx":58,"by":344,"bw":1805,"bh":700,"tx":0,"ty":11,"tur":0,"mx":748}},{"name":"ZAGOR(Radio & Safety Certificates)","bg":"p16-bg.png","bgB":27536,"a":{"f":"p16-alt.png","B":143537,"pw":1806,"ph":2340,"bx":58,"by":344,"bw":1805,"bh":700,"tx":0,"ty":11,"tur":0,"mx":1166}},{"name":"ZAGOR(Crew certificates)","bg":"p17-bg.png","bgB":46632,"a":{"f":"p17-alt.png","B":111447,"pw":1806,"ph":613,"bx":58,"by":622,"bw":1805,"bh":422,"tx":0,"ty":11,"tur":0,"mx":136}}]};
+var st=document.getElementById('st'),uy=document.getElementById('uy');
+var cur=-1,tShow=0,pg=null,sleeping=false,lastK=-1,lastCheck=0,pre=[];
+function fit(){
+  var w=window.innerWidth||document.documentElement.clientWidth,h=window.innerHeight||document.documentElement.clientHeight;
+  var s=Math.min(w/1920,h/1080);
+  var t='translate('+Math.round((w-1920*s)/2)+'px,'+Math.round((h-1080*s)/2)+'px) scale('+s+')';
+  st.style.webkitTransform=t;st.style.transform=t;
+}
+function src(f){return 'img/'+f+'?v='+D.v;}
+function mkImg(f,w,h,l,t){
+  var i=new Image();i.width=w;i.height=h;
+  i.style.left=l+'px';i.style.top=t+'px';i.style.width=w+'px';i.style.height=h+'px';
+  i.src=src(f);return i;
+}
+function build(n){
+  var P=D.p[n],d=document.createElement('div'),need=0,got=0,o={el:d,ready:false,u:null,a:null,P:P};
+  d.className='pg';
+  function cnt(i){need++;var f=function(){got++;if(got>=need&&!o.ready){o.ready=true;reveal(o);}};i.onload=f;i.onerror=f;}
+  var b=mkImg(P.bg,1920,1080,0,0);cnt(b);d.appendChild(b);
+  var ks=['u','a'];
+  for(var j=0;j<2;j++){
+    var c=P[ks[j]];if(!c){continue;}
+    var box=document.createElement('div');box.className='cl';
+    box.style.left=c.bx+'px';box.style.top=c.by+'px';box.style.width=c.bw+'px';box.style.height=c.bh+'px';
+    var im=mkImg(c.f,c.pw,c.ph,c.tx,c.ty);cnt(im);
+    box.appendChild(im);d.appendChild(box);o[ks[j]]=im;
+  }
+  setTimeout(function(){if(!o.ready){o.ready=true;reveal(o);}},4000);
+  return o;
+}
+function reveal(o){
+  if(o.dead){return;}
+  if(pg&&pg!==o&&pg.el.parentNode){pg.dead=true;pg.el.parentNode.removeChild(pg.el);}
+  pg=o;lastK=-1;tShow=Date.now();
+  void o.el.offsetWidth;
+  o.el.style.opacity='1';
+  preload((cur+1)%D.n);
+}
+function show(n){
+  cur=n;var o=build(n);
+  st.insertBefore(o.el,uy);
+  /* eski sayfa yeni hazir olana kadar ekranda kalir; hazir olunca reveal() degistirir */
+  if(pg){o.el.style.zIndex=2;}
+}
+function preload(n){
+  pre=[];var P=D.p[n],f=[P.bg];if(P.u){f.push(P.u.f);}if(P.a){f.push(P.a.f);}
+  for(var i=0;i<f.length;i++){var im=new Image();im.src=src(f[i]);pre.push(im);}
+}
+function uykuda(){
+  var d=new Date(),dk=d.getHours()*60+d.getMinutes();
+  return dk>=D.ub||dk<D.ue;
+}
+function tick(){
+  var now=Date.now();
+  if(now-lastCheck>5000){
+    lastCheck=now;var z=uykuda();
+    if(z!==sleeping){sleeping=z;uy.style.display=z?'block':'none';if(!z){cur=-1;}}
+  }
+  if(sleeping){return;}
+  var s=Math.floor(now/D.slot)%D.n;
+  if(s!==cur){show(s);return;}
+  if(!pg||!pg.ready){return;}
+  var k=Math.floor((now-tShow-D.bekle)/D.tick);if(k<0){k=0;}
+  if(k===lastK){return;}lastK=k;
+  var P=pg.P,off,t;
+  if(P.u&&pg.u&&P.u.tur>0&&P.u.mx>0){
+    off=Math.round(((k*D.step)%P.u.tur)*D.k);
+    t='translate3d(0,'+(-off)+'px,0)';pg.u.style.webkitTransform=t;pg.u.style.transform=t;
+  }
+  if(P.a&&pg.a&&P.a.mx>0){
+    off=Math.round(Math.min(P.a.mx,k*D.step)*D.k);
+    t='translate3d(0,'+(-off)+'px,0)';pg.a.style.webkitTransform=t;pg.a.style.transform=t;
+  }
+}
+/* Surum: PC sayfasiyla ayni 30 sn yoklama; degisince tam yenile (resimler yeni ?v= ile gelir). */
+function surum(){
+  try{
+    var x=new XMLHttpRequest();
+    x.open('GET','/surum.txt?t='+(Date.now()),true);
+    x.onreadystatechange=function(){
+      if(x.readyState!==4||x.status!==200){return;}
+      var s=(x.responseText||'').replace(/[^0-9a-f]/g,'');
+      if(s&&s!==D.v){location.replace(location.pathname+'?t='+(Date.now()));}
+    };
+    x.send(null);
+  }catch(e){}
+}
+fit();
+/* --- TAM EKRAN (eski #izin katmani ile ayni gorunum/yazi; Murat 10.12.2026) ---
+   Herhangi bir tus / tiklama / dokunma tam ekran ister. preventDefault YOK. */
+var izinEl=document.getElementById('izin'),fsCagri=0,fsHata='';
+function tamEkranDa(){
+  return !!(document.fullscreenElement||document.webkitFullscreenElement||document.mozFullScreenElement||document.msFullscreenElement);
+}
+function tamEkranIste(){
+  if(tamEkranDa()){return true;}
+  var e=document.documentElement;
+  try{
+    if(e.requestFullscreen){fsCagri++;e.requestFullscreen();return true;}
+    if(e.webkitRequestFullscreen){fsCagri++;e.webkitRequestFullscreen();return true;}
+    if(e.webkitRequestFullScreen){fsCagri++;
+      if(typeof Element!=='undefined'&&Element.ALLOW_KEYBOARD_INPUT){e.webkitRequestFullScreen(Element.ALLOW_KEYBOARD_INPUT);}
+      else{e.webkitRequestFullScreen();}
+      return true;}
+    if(e.mozRequestFullScreen){fsCagri++;e.mozRequestFullScreen();return true;}
+    if(e.msRequestFullscreen){fsCagri++;e.msRequestFullscreen();return true;}
+  }catch(x){fsHata=String(x&&x.message||x);}
+  return false;
+}
+function katmanGuncelle(){
+  if(!izinEl){return;}
+  if(sleeping||tamEkranDa()){izinEl.style.display='none';}
+  else{izinEl.style.display='block';try{izinEl.focus();}catch(x){}}
+}
+function hareket(){
+  tamEkranIste();
+  setTimeout(katmanGuncelle,600);
+}
+function fsDegisti(){
+  fit();katmanGuncelle();
+  setTimeout(fit,300);setTimeout(fit,1000);
+}
+function bagla(hedef,ad,fn){if(hedef&&hedef.addEventListener){hedef.addEventListener(ad,fn,false);}}
+bagla(document,'keydown',hareket);
+bagla(document,'click',hareket);
+bagla(document,'touchstart',hareket);
+var fsAdlari=['fullscreenchange','webkitfullscreenchange','mozfullscreenchange','MSFullscreenChange'];
+for(var fi=0;fi<fsAdlari.length;fi++){bagla(document,fsAdlari[fi],fsDegisti);}
+window.onresize=function(){fit();};
+tamEkranIste();          /* acilista bir kez sessiz dene (reddedilebilir, zararsiz) */
+setTimeout(katmanGuncelle,900);
+setInterval(katmanGuncelle,3000);
+setInterval(tick,45);setInterval(surum,30000);
+tick();
+</script></body></html>
